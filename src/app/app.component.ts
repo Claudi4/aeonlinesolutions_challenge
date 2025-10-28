@@ -6,17 +6,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  formData = {
-    firstName: '',
-    lastName: '',
-    dateOfBirth: '',
-    mobilePhone: '',
-    email: '',
-    homeOwnership: ''
-  };
-
-  onSubmit() {
-    console.log('Form submitted:', this.formData);
-    // Aquí puedes agregar la lógica para enviar el formulario
-  }
+  title = 'privalia-quote-form';
 }
