@@ -1,5 +1,18 @@
 /* You can add global styles to this file, and also import other style files */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap');
+
+// Variables de colores
+:root {
+  --primary-color: #0049C1;
+  --danger-color: #FF0004;
+  --danger-hover: #b50000;
+  --text-dark: #000000;
+  --text-secondary: #666;
+  --bg-light: #F9F9F9;
+  --border-color: #e0e0e0;
+}
 
 * {
   margin: 0;
@@ -8,6 +21,158 @@
 }
 
 body {
-  font-family: 'Roboto', sans-serif;
+  font-family: 'Open Sans', sans-serif;
   background-color: #f5f5f5;
+}
+
+// Utility classes
+.font-oswald {
+  font-family: 'Oswald', sans-serif;
+}
+
+.font-open-sans {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.text-size-26 {
+  font-size: 26px;
+}
+
+.text-size-20 {
+  font-size: 20px;
+}
+
+.text-size-18 {
+  font-size: 18px;
+}
+
+.text-size-16 {
+  font-size: 16px;
+}
+
+.text-size-14 {
+  font-size: 14px;
+}
+
+.text-size-13 {
+  font-size: 13px;
+}
+
+.text-size-12 {
+  font-size: 12px;
+}
+
+.letter-spacing-sm {
+  letter-spacing: 0.02em;
+}
+
+.line-height-18 {
+  line-height: 18px;
+}
+
+.line-height-16 {
+  line-height: 1.6;
+}
+
+.line-height-15 {
+  line-height: 1.5;
+}
+
+.bg-custom-light {
+  background-color: var(--bg-light);
+}
+
+.text-primary-custom {
+  color: var(--primary-color);
+}
+
+.btn-custom-danger {
+  background-color: var(--danger-color);
+  border-color: var(--danger-color);
+  
+  &:hover {
+    background-color: var(--danger-hover) !important;
+    border-color: var(--danger-hover) !important;
+  }
+}
+
+.btn-custom-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #ffffff;
+  
+  &:hover {
+    background-color: #1565c0 !important;
+    border-color: #1565c0 !important;
+  }
+}
+
+.max-width-80 {
+  max-width: 80px;
+}
+
+.max-width-100 {
+  max-width: 100px;
+}
+
+.max-width-logo {
+  max-width: 120px;
+}
+
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+.text-info-blue {
+  color: #0066CC;
+}
+
+.border-primary-custom {
+  border: 2px solid var(--primary-color) !important;
+}
+
+.rounded-lg {
+  border-radius: 12px !important;
+}
+
+.gap-2 {
+  gap: 8px;
+}
+
+.icon-size-24 {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-size-20 {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-size-14 {
+  width: 14px;
+  height: 14px;
+}
+
+.icon-phone {
+  width: 18px;
+  height: 18px;
+
+  @media (min-width: 768px) {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+// Responsive utilities
+@media (max-width: 767px) {
+  .w-md-auto {
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .w-md-auto {
+    width: auto !important;
+  }
 }

@@ -1,229 +1,101 @@
-// Header Styles
-.header {
-  background-color: #ffffff;
-  border-bottom: 1px solid #e0e0e0;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+// Estilos personalizados mínimos - la mayoría se manejan con clases de Bootstrap y utilidades globales
 
-  .logo {
-    svg {
-      max-width: 100%;
-      height: auto;
-    }
-  }
-
-  .header-info {
-    font-size: 14px;
-    color: #333;
-
-    .phone-number {
-      font-weight: 600;
-    }
-
-    .separator {
-      color: #999;
-    }
-
-    .language {
-      svg {
-        vertical-align: middle;
-      }
-    }
-  }
-}
-
-// Main Content Styles
-.main-content {
-  padding: 40px 0;
-  min-height: calc(100vh - 200px);
-  background-color: #f5f5f5;
-
-  @media (max-width: 767px) {
-    padding: 30px 0;
-  }
-}
-
-.form-card {
-  background-color: #ffffff;
-  border-radius: 8px;
-  padding: 40px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-
-  @media (max-width: 767px) {
-    padding: 30px 20px;
-  }
-}
-
-.form-title {
-  color: #1e88e5;
-  font-size: 32px;
-  font-weight: 500;
-  margin-bottom: 30px;
-
-  @media (max-width: 767px) {
-    font-size: 24px;
-    margin-bottom: 20px;
-  }
-}
-
-.form-subtitle {
-  color: #333;
-  font-size: 20px;
-  font-weight: 500;
-  margin-bottom: 30px;
-
-  @media (max-width: 767px) {
-    font-size: 18px;
-  }
-}
-
-// Form Floating Styles
-.form-floating {
+// Form Fieldset Styles (label dentro del borde - diseño personalizado que no se puede lograr solo con Bootstrap)
+.form-fieldset {
   position: relative;
+  border: 1px solid var(--primary-color, #0049C1);
+  border-radius: 8px;
+  padding: 0;
   margin-bottom: 20px;
 
-  .form-control,
-  .form-select {
-    border: 1px solid #ced4da;
-    border-radius: 4px;
-    padding: 1rem 0.75rem;
-    height: 58px;
-    font-size: 16px;
-    transition: all 0.3s ease;
-
-    &:focus {
-      border-color: #1e88e5;
-      box-shadow: 0 0 0 0.2rem rgba(30, 136, 229, 0.25);
-      outline: none;
-    }
-
-    &:valid,
-    &:not(:placeholder-shown) {
-      ~ .check-icon {
-        display: block;
-      }
-    }
-  }
-
-  label {
-    color: #666;
-    font-size: 14px;
-    padding: 0.5rem 0.75rem;
-  }
-
-  .check-icon {
+  .form-legend {
     position: absolute;
-    right: 15px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #1e88e5;
-    font-size: 20px;
-    font-weight: bold;
-    display: none;
-    pointer-events: none;
-  }
-}
-
-// Lorem Text Styles
-.lorem-text {
-  color: #666;
-  font-size: 14px;
-  line-height: 1.6;
-  text-align: justify;
-
-  p {
-    margin-bottom: 15px;
-  }
-}
-
-// Submit Button Styles
-.btn-submit {
-  background-color: #dc0000;
-  color: #ffffff;
-  border: none;
-  border-radius: 4px;
-  padding: 12px 60px;
-  font-size: 18px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-  text-transform: capitalize;
-
-  &:hover {
-    background-color: #b50000;
+    top: -10px;
+    left: 12px;
+    background-color: #ffffff;
+    padding: 0 6px;
+    color: var(--text-secondary, #666);
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.5;
   }
 
-  &:focus {
-    outline: none;
-    box-shadow: 0 0 0 0.2rem rgba(220, 0, 0, 0.25);
-  }
+  .input-wrapper {
+    position: relative;
+    padding: 10px 15px;
 
-  @media (max-width: 767px) {
-    width: 100%;
-    padding: 14px 40px;
-  }
-}
-
-// Footer Styles
-.footer {
-  background-color: #ffffff;
-  border-top: 1px solid #e0e0e0;
-  padding: 30px 0;
-  margin-top: 40px;
-
-  .footer-text {
-    color: #666;
-    font-size: 13px;
-    margin-bottom: 15px;
-  }
-
-  .footer-links {
-    margin-bottom: 20px;
-
-    .footer-link {
-      color: #333;
-      text-decoration: none;
-      font-size: 12px;
-      transition: color 0.3s ease;
-
-      &:hover {
-        color: #1e88e5;
-        text-decoration: underline;
-      }
-    }
-
-    .separator {
-      color: #999;
-      margin: 0 8px;
-    }
-
-    @media (max-width: 767px) {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-
-      .separator {
-        display: none;
-      }
-    }
-  }
-
-  .footer-logo {
-    svg {
-      max-width: 100%;
+    .form-control,
+    .form-select {
+      border: none;
+      padding: 8px 45px 8px 0;
       height: auto;
+      font-size: 16px;
+      width: 100%;
+      background: transparent;
+      box-shadow: none;
+
+      &:focus {
+        outline: none;
+        box-shadow: none;
+        border: none;
+      }
+
+      &::placeholder {
+        color: #333;
+      }
+
+      &:valid:not(:placeholder-shown),
+      &:not(:placeholder-shown) {
+        ~ .check-icon {
+          display: block;
+        }
+      }
     }
+
+    .form-select {
+      padding: 8px 30px 8px 0;
+      appearance: none;
+      background-image: none;
+
+      ~ .select-icon {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        pointer-events: none;
+        
+        &::before {
+          content: '▼';
+          color: #333;
+          font-size: 12px;
+        }
+      }
+    }
+
+    .check-icon {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: none;
+      pointer-events: none;
+      width: 20px;
+      height: 20px;
+      background-image: url('/assets/images/check.svg');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+    }
+  }
+
+  &:focus-within {
+    border-color: #1e88e5;
   }
 }
 
-// Responsive Adjustments
-@media (max-width: 767px) {
-  .header {
-    .header-info {
-      font-size: 12px;
-
-      .phone-number {
-        font-size: 14px;
-      }
-    }
-  }
+// Hover effects for footer links
+footer a:hover {
+  color: #1e88e5 !important;
+  text-decoration: underline !important;
 }
